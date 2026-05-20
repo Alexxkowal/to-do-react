@@ -1,0 +1,46 @@
+.todo-item {
+  list-style: none;
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+}
+
+.todo-item__text {
+  color: var(--text-strong);
+  word-break: break-word;
+}
+
+.todo-item__actions,
+.todo-item__edit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.todo-item__edit {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo-item__input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--input-bg);
+  color: var(--text-strong);
+  font: inherit;
+}
+
+.todo-item__input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
